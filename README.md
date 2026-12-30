@@ -4,7 +4,7 @@
 
 I build AI applications in Python. My final-year project is a multi-agent system for e-commerce. I’m exploring how a coordinator can recover from a failed tool call without repeating an action.
 
-[Seven semesters of project notes](https://github.com/imkashifai/imkashifai/blob/main/JOURNEY.md) · [C++ test suite](https://github.com/imkashifai/imkashifai/blob/main/test.py) · [LinkedIn](https://www.linkedin.com/in/kashifai/)
+[Project journal · C++ to AI systems](https://github.com/imkashifai/imkashifai/blob/main/JOURNEY.md) · [C++ test suite](https://github.com/imkashifai/imkashifai/blob/main/test.py) · [LinkedIn](https://www.linkedin.com/in/kashifai/)
 
 ## Technical skills
 
@@ -29,7 +29,7 @@ I build AI applications in Python. My final-year project is a multi-agent system
 
 ## Run the code
 
-These new AI-assisted exercises revisit my first semester. Each guide includes a build command, example input and expected output.
+These new AI-assisted exercises revisit the C++ fundamentals I learned when I started programming. Each guide includes a build command, example input and expected output.
 
 - [Frame differences](https://github.com/imkashifai/imkashifai/blob/main/frames.md) — compare pixels in two grayscale frames.
 - [Maze search](https://github.com/imkashifai/imkashifai/blob/main/grid.md) — trace a recursive search through dead ends.
