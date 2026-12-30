@@ -37,3 +37,7 @@ I worked on a Power BI patient dashboard, Walmart sales warehousing and a phishi
 ## S07 · Current work
 
 My current projects cover Hadoop and Spark, reinforcement learning and computer vision. I’m studying Q-learning, DQN and Double DQN alongside parallel performance. My final-year project aims to coordinate several agents for e-commerce workflows. A scenario I want to test is a tool timing out after accepting a request. How can the coordinator recover without repeating the action?
+
+### NLP, generative AI and cloud computing
+
+I also worked on several natural language processing and generative AI projects during this period. My cloud computing work covered Amazon Web Services (AWS), Microsoft Azure and Oracle Cloud. I’ll document each project separately with its inputs, implementation, tests and limitations as I verify the original work.
